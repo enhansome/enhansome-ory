@@ -89,7 +89,7 @@
                 "open_issues": 243,
                 "owner": "ory",
                 "repo": "kratos",
-                "stars": 14000,
+                "stars": 14003,
                 "topics": [
                   "hacktoberfest",
                   "identity",
@@ -126,7 +126,7 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-27T15:23:59Z",
-                "open_issues": 109,
+                "open_issues": 108,
                 "owner": "ory",
                 "repo": "oathkeeper",
                 "stars": 3611,
@@ -1225,7 +1225,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:05:29.633Z",
+    "last_updated": "2026-11-28T17:40:49.230Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of examples and solutions created by the Ory Community. ",
