@@ -19,7 +19,7 @@
             "open_issues": 26,
             "owner": "ory",
             "repo": "dockertest",
-            "stars": 4524,
+            "stars": 4523,
             "topics": [
               "automation",
               "ci",
@@ -45,10 +45,10 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2025-11-20T01:13:40Z",
-            "open_issues": 64,
+            "open_issues": 65,
             "owner": "ory",
             "repo": "fosite",
-            "stars": 2635,
+            "stars": 2636,
             "topics": [
               "auth",
               "authentication",
@@ -89,7 +89,7 @@
                 "open_issues": 243,
                 "owner": "ory",
                 "repo": "kratos",
-                "stars": 14003,
+                "stars": 14008,
                 "topics": [
                   "hacktoberfest",
                   "identity",
@@ -129,7 +129,7 @@
                 "open_issues": 108,
                 "owner": "ory",
                 "repo": "oathkeeper",
-                "stars": 3611,
+                "stars": 3612,
                 "topics": [
                   "api-gateway",
                   "golang",
@@ -1225,7 +1225,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:40:49.230Z",
+    "last_updated": "2026-11-29T18:01:46.826Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of examples and solutions created by the Ory Community. ",
