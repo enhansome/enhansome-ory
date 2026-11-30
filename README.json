@@ -19,7 +19,7 @@
             "open_issues": 26,
             "owner": "ory",
             "repo": "dockertest",
-            "stars": 4523,
+            "stars": 4524,
             "topics": [
               "automation",
               "ci",
@@ -48,7 +48,7 @@
             "open_issues": 65,
             "owner": "ory",
             "repo": "fosite",
-            "stars": 2636,
+            "stars": 2637,
             "topics": [
               "auth",
               "authentication",
@@ -86,10 +86,10 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-29T09:30:37Z",
-                "open_issues": 243,
+                "open_issues": 242,
                 "owner": "ory",
                 "repo": "kratos",
-                "stars": 14008,
+                "stars": 14012,
                 "topics": [
                   "hacktoberfest",
                   "identity",
@@ -172,7 +172,7 @@
                 "open_issues": 10,
                 "owner": "getlarge",
                 "repo": "ticketing",
-                "stars": 126,
+                "stars": 127,
                 "topics": [
                   "angular",
                   "docker",
@@ -392,7 +392,7 @@
                 "open_issues": 10,
                 "owner": "dhia-gharsallaoui",
                 "repo": "kratos-admin-ui",
-                "stars": 68,
+                "stars": 69,
                 "topics": [
                   "identity-management",
                   "material-ui",
@@ -421,7 +421,7 @@
                 "open_issues": 1,
                 "owner": "karlis-vagalis",
                 "repo": "kratos-selfservice",
-                "stars": 32,
+                "stars": 31,
                 "topics": [
                   "melt-ui",
                   "ory",
@@ -1038,8 +1038,8 @@
                 "id": 689195435,
                 "language": "Java",
                 "license": "MIT",
-                "last_commit": "2026-11-25T23:43:25Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-30T19:53:10Z",
+                "open_issues": 2,
                 "owner": "ardetrick",
                 "repo": "testcontainers-ory-hydra",
                 "stars": 4,
@@ -1225,7 +1225,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:01:46.826Z",
+    "last_updated": "2026-11-30T22:46:35.872Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of examples and solutions created by the Ory Community. ",

@@ -49,8 +49,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for pointers on how to contribute.
 
 Overview of the main projects in the Ory ecosystem.
 
-* [Ory Dockertest](https://github.com/ory/dockertest) ⭐ 4,523 | 🐛 26 | 🌐 Go | 📅 2026-11-20
-* [Ory Fosite](https://github.com/ory/fosite) ⭐ 2,636 | 🐛 65 | 🌐 Go | 📅 2025-11-20
+* [Ory Dockertest](https://github.com/ory/dockertest) ⭐ 4,524 | 🐛 26 | 🌐 Go | 📅 2026-11-20
+* [Ory Fosite](https://github.com/ory/fosite) ⭐ 2,637 | 🐛 65 | 🌐 Go | 📅 2025-11-20
 * [Ory Network](https://www.ory.com/network)
 * [Ory Hydra](https://www.ory.com/hydra)
 * [Ory Kratos](https://www.ory.com/kratos)
@@ -99,7 +99,7 @@ Developer resources and forums for discussing Ory and meeting other users
 
 ### Ory Kratos
 
-* [Ory Kratos reverse proxy (Nginx) example](https://github.com/ory/kratos/discussions/1049) ⭐ 14,008 | 🐛 243 | 🌐 Go | 📅 2026-07-29
+* [Ory Kratos reverse proxy (Nginx) example](https://github.com/ory/kratos/discussions/1049) ⭐ 14,012 | 🐛 242 | 🌐 Go | 📅 2026-07-29
 * [Building a Quarkus application with Ory Kratos](https://hauke.me/writing/2021-03-building-a-quarkus-application-with-ory-kratos/)
 
 ### Ory Hydra
@@ -139,7 +139,7 @@ Code examples that show how to integrate Ory with a framework, software stack, o
 
 ### Ory Ecosystem
 
-* [Microservices app using Ory, NestJS, Kubernetes](https://github.com/getlarge/ticketing) ⭐ 126 | 🐛 10 | 🌐 TypeScript | 📅 2024-08-26
+* [Microservices app using Ory, NestJS, Kubernetes](https://github.com/getlarge/ticketing) ⭐ 127 | 🐛 10 | 🌐 TypeScript | 📅 2024-08-26
 * [Ory Kratos, Keto, Oathkeeper Kubernetes example](https://github.com/pngouin/k8s-ory-example) ⭐ 53 | 🐛 0 | 🌐 Shell | 📅 2022-04-18
 * [Next.js based starter for Ory Kratos and Ory Hydra](https://github.com/markusthielker/next-ory) ⚠️ Archived
 * [Selfhosted admin frontend in ASP.net](https://github.com/josxha/OryUI) ⚠️ Archived
@@ -149,8 +149,8 @@ Code examples that show how to integrate Ory with a framework, software stack, o
 ### Ory Kratos
 
 * [Ory Kratos Admin Interface in React example](https://github.com/dfoxg/kratos-admin-ui) ⚠️ Archived
-* [Ory Kratos Admin Interface with analytics](https://github.com/dhia-gharsallaoui/kratos-admin-ui) ⭐ 68 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-24
-* [Ory Kratos Sveltekit with MeltUI and TailwindCSS example](https://github.com/karlis-vagalis/kratos-selfservice) ⭐ 32 | 🐛 1 | 🌐 Svelte | 📅 2025-01-09
+* [Ory Kratos Admin Interface with analytics](https://github.com/dhia-gharsallaoui/kratos-admin-ui) ⭐ 69 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-24
+* [Ory Kratos Sveltekit with MeltUI and TailwindCSS example](https://github.com/karlis-vagalis/kratos-selfservice) ⭐ 31 | 🐛 1 | 🌐 Svelte | 📅 2025-01-09
 * [Ory Kratos Svelte Node example](https://github.com/emrahcom/kratos-selfservice-svelte-node) ⭐ 28 | 🐛 1 | 🌐 Svelte | 📅 2026-11-07
 * [Ory Kratos Nuxt example](https://github.com/khusseini/nuxt-kratos-selfservice) ⭐ 7 | 🐛 0 | 🌐 Vue | 📅 2024-10-10
 * [Ory Kratos for Plug apps example](https://github.com/ScoreVision/kratos_plug) ⭐ 7 | 🐛 1 | 🌐 Elixir | 📅 2023-06-13
@@ -187,7 +187,7 @@ Community projects, configuration tools, or development helpers extending Ory se
 * [Ory Hydra Terraform Provider](https://github.com/svrakitin/terraform-provider-hydra) ⭐ 23 | 🐛 5 | 🌐 Go | 📅 2024-12-11
 * [Ory Hydra OAuth2 Token Exchange RFC 8693](https://github.com/ApelegHQ/ts-hydra-rfc8693) ⭐ 9 | 🐛 1 | 🌐 TypeScript | 📅 2024-09-12
 * [Ory Hydra Golang HTTP middleware](https://github.com/ngyewch/hydra-login-consent) ⭐ 7 | 🐛 1 | 🌐 Go | 📅 2026-06-08
-* [Ory Hydra Testcontainer](https://github.com/ardetrick/testcontainers-ory-hydra) ⭐ 4 | 🐛 0 | 🌐 Java | 📅 2026-11-25
+* [Ory Hydra Testcontainer](https://github.com/ardetrick/testcontainers-ory-hydra) ⭐ 4 | 🐛 2 | 🌐 Java | 📅 2026-11-30
 * [Ory Hydra ExpressJS OAuth2 Middleware for MCP Servers](https://github.com/jeffdyke/hydra-headless-ts) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-09
 
 ### Ory Keto
@@ -229,4 +229,4 @@ You can find old, archived, outdated, or incomplete projects in [ARCHIVE.md](./A
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
